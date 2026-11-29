@@ -12,6 +12,15 @@
 
 </div>
 
+<div align="center">
+  <h2>¿Buscas seguridad de nivel militar para tu servidor?</h2>
+  <p>PremiumLoginForce no es un plugin de login más. Es una suite Zero Trust diseñada para evitar ataques de fuerza bruta, secuestro de sesiones y amenazas de red en entornos Multiserver.</p>
+  
+  <a href="https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Installation">
+    <img src="https://img.shields.io/badge/Instalar_Beta_Ahora-00b8d4?style=for-the-badge&logo=minecraft&logoColor=white">
+  </a>
+</div>
+
 ---
 
 > ⚠️ **DESPLIEGUE BETA OFICIAL (`v9.0.0-hybrid.beta2`)**  
