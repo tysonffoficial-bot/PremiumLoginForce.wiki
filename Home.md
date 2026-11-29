@@ -23,11 +23,10 @@
 
 | 🚀 Inicio y Configuración | 🔐 Módulos de Seguridad | 🌐 Red y Almacenamiento |
 | :--- | :--- | :--- |
-| 📦 [Guía de Instalación Rápida](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Installation) | 🔑 **[2FA & TOTP Self-Enrollment](#)** | 🔄 **[Redis Network Sync](#)** |
-| 📜 [Lista de Comandos y Permisos](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions) | 🪪 **[Passkeys / WebAuthn (HTTPS)](#)** | 🖥️ **[Web Security Console](#)** |
-| ⚙️ [Explicación del config.yml](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration) | 🛡️ **[Step-Up Auth & Dual-Control](#)** | 🗄️ **[Base de Datos (MySQL/SQLite)](#)** |
-| 🩺 **[Diagnóstico `/plf doctor`](#)** | 📊 **[Risk Engine & Threat Detection](#)** | 🚨 **[Break-Glass & Account Freeze](#)** |
-
+| 📦 [Guía de Instalación Rápida](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Installation) | 🔑 [2FA & TOTP Self-Enrollment](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions#1-comandos-de-autoservicio-y-jugador) | 🔄 [Redis Network Sync](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration#-6-sincronizaci%C3%B3n-de-red-redis-network-sync) |
+| 📜 [Lista de Comandos y Permisos](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions) | 🪪 [Passkeys / WebAuthn (HTTPS)](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration#-5-motor-zero-trust-step-up-dual-control--passkeys) | 🖥️ [Web Security Console](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions#3-comandos-de-infraestructura-soc-y-operaciones) |
+| ⚙️ [Explicación del config.yml](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration) | 🛡️ [Step-Up Auth & Dual-Control](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration#-5-motor-zero-trust-step-up-dual-control--passkeys) | 🗄️ [Base de Datos (MySQL/SQLite)](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration#-1-almacenamiento-y-base-de-datos-storage) |
+| 🩺 [Diagnóstico `/plf doctor`](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Diagnostics) | 📊 [Risk Engine & Threat Detection](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration#-7-consola-soc-y-playbooks-de-respuesta) | 🚨 [Break-Glass & Account Freeze](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions#-control-de-accesos-y-bloqueos) |
 ---
 
 ## ⚡ Capas de Seguridad Destacadas
