@@ -24,8 +24,8 @@
 | 🚀 Inicio y Configuración | 🔐 Módulos de Seguridad | 🌐 Red y Almacenamiento |
 | :--- | :--- | :--- |
 | 📦 [Guía de Instalación Rápida](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Installation) | 🔑 **[2FA & TOTP Self-Enrollment](#)** | 🔄 **[Redis Network Sync](#)** |
-| 📜 **[Lista de Comandos y Permisos](#)** | 🪪 **[Passkeys / WebAuthn (HTTPS)](#)** | 🖥️ **[Web Security Console](#)** |
-| ⚙️ **[Explicación del config.yml](#)** | 🛡️ **[Step-Up Auth & Dual-Control](#)** | 🗄️ **[Base de Datos (MySQL/SQLite)](#)** |
+| 📜 [Lista de Comandos y Permisos](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Commands-and-Permissions) | 🪪 **[Passkeys / WebAuthn (HTTPS)](#)** | 🖥️ **[Web Security Console](#)** |
+| ⚙️ [Explicación del config.yml](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Configuration) | 🛡️ **[Step-Up Auth & Dual-Control](#)** | 🗄️ **[Base de Datos (MySQL/SQLite)](#)** |
 | 🩺 **[Diagnóstico `/plf doctor`](#)** | 📊 **[Risk Engine & Threat Detection](#)** | 🚨 **[Break-Glass & Account Freeze](#)** |
 
 ---
