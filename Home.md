@@ -1,1 +1,0 @@
-![Premium Login Force](https://raw.githubusercontent.com/tysonffoficial-bot/PremiumLoginForce/main/assets/banner.png)
