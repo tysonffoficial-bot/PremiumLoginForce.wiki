@@ -17,4 +17,4 @@
 
 ### ⚙️ Soporte
 - [GitHub Issues](https://github.com/tysonffoficial-bot/PremiumLoginForce/issues)
-- [Discord](https://discord.gg/tu-enlace) <!-- ¡Pon aquí tu enlace de Discord si tienes! -->
+- [Discord](https://dc.gg/axelity) <!-- ¡Pon aquí tu enlace de Discord si tienes! -->
