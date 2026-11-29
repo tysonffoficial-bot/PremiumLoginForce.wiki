@@ -23,7 +23,7 @@
 
 | 🚀 Inicio y Configuración | 🔐 Módulos de Seguridad | 🌐 Red y Almacenamiento |
 | :--- | :--- | :--- |
-| 📦 **[Guía de Instalación Rápida](#)** | 🔑 **[2FA & TOTP Self-Enrollment](#)** | 🔄 **[Redis Network Sync](#)** |
+| 📦 [Guía de Instalación Rápida](https://github.com/tysonffoficial-bot/PremiumLoginForce/wiki/Installation) | 🔑 **[2FA & TOTP Self-Enrollment](#)** | 🔄 **[Redis Network Sync](#)** |
 | 📜 **[Lista de Comandos y Permisos](#)** | 🪪 **[Passkeys / WebAuthn (HTTPS)](#)** | 🖥️ **[Web Security Console](#)** |
 | ⚙️ **[Explicación del config.yml](#)** | 🛡️ **[Step-Up Auth & Dual-Control](#)** | 🗄️ **[Base de Datos (MySQL/SQLite)](#)** |
 | 🩺 **[Diagnóstico `/plf doctor`](#)** | 📊 **[Risk Engine & Threat Detection](#)** | 🚨 **[Break-Glass & Account Freeze](#)** |
